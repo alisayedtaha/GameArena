@@ -1,0 +1,613 @@
+ h1,
+ h2,
+ h3,
+ h4,
+ h5 {
+   font-family: "Days One", sans-serif;
+ }
+
+ body {
+   font-family: "Chakra Petch", sans-serif;
+   background-color: #0B0E13;
+ }
+ 
+ .home {
+   background-image: linear-gradient(rgba(0, 0, 0, 0.9) 100%), url(../img/hero-bg-H6PoyNYD.jpg);
+   background-size: cover;
+   background-position: center center;
+   min-height: 100vh;
+ }
+
+ .home-lefy h1 {
+   font-size: 60px;
+   color: white;
+   font-weight: 800;
+   line-height: 1.25;
+ }
+
+ .home-lefy p {
+   color: white;
+   line-height: 1.7;
+
+ }
+
+ .btn-neon {
+   background-color: #CBFE1C;
+   color: black;
+   padding: 14px 28px;
+   font-size: 18px;
+   border-radius: 10px;
+   font-weight: 700;
+ }
+
+ .btn-outline-neon {
+   color: #CBFE1C;
+   border: 2px solid #CBFE1C;
+   padding: 14px 28px;
+   font-size: 18px;
+ }
+
+ .home-img img {
+   width: 100%;
+   height: 380px;
+   border: 4px solid #CBFE1C;
+   border-radius: 15px;
+ }
+
+ .player-card {
+   background-color: #0B0E13;
+   bottom: 20px;
+   left: -30px;
+   padding: 15px 20px;
+   border-radius: 15px;
+   border: 2px solid;
+   display: flex;
+   align-items: center;
+   gap: 9px;
+ }
+
+ .navbar {
+   background-color: #0B0E13;
+ }
+
+ .navbar a {
+   color: azure;
+ }
+
+ .navbar-brand {
+   font-weight: 700;
+   color: #CBFE1C !important;
+ }
+
+ .nav-link:hover {
+   color: #CBFE1C;
+ }
+
+ .nav-link.active {
+   color: #CBFE1C;
+ }
+
+ .navbar-nav .nav-link.active,
+ .navbar-nav .nav-link:hover {
+   color: #CBFE1C !important;
+   transition: 0.3s;
+ }
+
+ .fa-regular:hover {
+   color: #CBFE1C !important;
+ }
+
+ .OUR-GAMES {
+   background-color: #0B0E13;
+ }
+
+ .OUR-GAMES h2 {
+   color: white;
+   font-size: 40px;
+ }
+
+ .OUR-GAMES p {
+   color: #CBFE1C;
+   font-weight: 700;
+ }
+
+ .games-divider {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 15px;
+   margin-bottom: 10px;
+ }
+
+ .games-divider .text {
+   color: #CBFE1C;
+   font-size: 14px;
+   font-weight: 900;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+ }
+
+ .games-divider .line {
+   height: 2px;
+   width: 60px;
+ }
+
+ .line-left {
+   background: linear-gradient(to right, transparent, #CBFE1C);
+ }
+
+ .line-right {
+   background: linear-gradient(to left, transparent, #CBFE1C);
+ }
+
+ .game-card img {
+   height: 300px;
+   object-fit: cover;
+   border: 2px solid transparent;
+   transition: 0.3s ease;
+ }
+
+ .game-card img:hover {
+   border-color: #CBFE1C;
+ }
+
+ .slider-btn {
+   width: 45px;
+   height: 45px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-color: rgba(255, 255, 255, 0.2);
+ }
+
+ .slider-btn:hover {
+   background-color: transparent !important;
+   border-color: #CBFE1C !important;
+   color: #CBFE1C !important;
+ }
+
+ .btn-view-all {
+   background: transparent;
+   color: #CBFE1C;
+   border: 2px solid #CBFE1C;
+   padding: 8px 25px;
+   font-weight: bold;
+   border-radius: 8px;
+   transition: 0.3s;
+ }
+
+ .btn-view-all:hover {
+   background: #CBFE1C;
+   color: black;
+ }
+
+ .game-card {
+   position: relative;
+   overflow: hidden;
+   border: 2px solid transparent;
+   transition: all 0.4s ease;
+   cursor: pointer;
+ }
+
+ .game-card .overlay {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: linear-gradient(to bottom, transparent 50%, rgba(223, 254, 0, 0.8) 100%);
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   padding: 15px;
+   opacity: 0;
+   transition: all 0.4s ease;
+   z-index: 2;
+ }
+
+ .game-card:hover .overlay {
+   opacity: 1;
+ }
+
+ .game-card:hover {
+   border-color: #dffe00;
+ }
+
+ .tags-container {
+   display: flex;
+   gap: 10px;
+   margin-bottom: auto;
+ }
+
+ .tag {
+   background: rgba(0, 0, 0, 0.6);
+   color: #fff;
+   padding: 5px 12px;
+   border-radius: 50px;
+   font-size: 11px;
+   font-weight: bold;
+   text-transform: uppercase;
+   display: flex;
+   align-items: center;
+   gap: 5px;
+ }
+
+ .game-title {
+   color: #000;
+   padding: 6px 15px;
+   font-weight: 800;
+   font-size: 15px;
+   border-radius: 4px;
+   position: absolute;
+   bottom: 20px;
+   left: 20px;
+   margin: 0;
+   z-index: 10;
+   width: fit-content;
+ }
+
+ .text-primary-color {
+   color: #d4ff3b !important;
+ }
+
+ .custom-card {
+   background-color: #1A1A1A;
+   border: 1px solid #333;
+   border-radius: 20px;
+   height: 100%;
+   transition: 0.3s ease;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+ }
+
+ .icon {
+   width: 60px !important;
+   height: 60px !important;
+   background-color: #1E2939;
+   border-radius: 15px;
+   display: flex !important;
+   align-items: center !important;
+   justify-content: center !important;
+   margin-bottom: 15px;
+ }
+
+ .custom-card:hover {
+   border-color: #d4ff3b;
+ }
+
+ .custom-card:hover .icon {
+   background-color: #CBFE1C !important;
+   color: #000 !important;
+ }
+
+ .custom-card:hover .icon i {
+   color: #000 !important;
+ }
+
+ .custom-card .icon {
+   font-size: 2.5rem;
+ }
+
+ .custom-card h5 {
+   font-size: 18px;
+   font-weight: 600;
+   margin: 0;
+ }
+
+ .active-card {
+   background-color: #d4ff3b !important;
+   padding: 0;
+   overflow: hidden;
+ }
+
+ .active-card img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+ }
+
+ .logos-section {
+   position: relative;
+   overflow: hidden;
+   padding: 40px 0;
+   background: #0B0E13;
+ }
+
+ .logos-row {
+   overflow: hidden;
+   white-space: nowrap;
+   margin: 20px 0;
+ }
+
+ .logos-track {
+   display: inline-flex;
+   gap: 20px;
+ }
+
+ .logos-track img {
+   width: 80px;
+   height: 80px;
+   border-radius: 15px;
+ }
+
+ .glow {
+   position: absolute;
+   top: 65%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 900px;
+   height: 100px;
+   background: radial-gradient(ellipse,
+       rgba(217, 255, 0, 0.4) 0%,
+       rgba(217, 255, 0, 0.9) 40%,
+       rgba(217, 255, 0, 0.2) 55%,
+       rgba(217, 255, 0, 0) 75%);
+   filter: blur(80px);
+   z-index: 0;
+ }
+
+ .logos-row {
+   position: relative;
+   z-index: 1;
+ }
+
+ .logos-row.left .logos-track {
+   animation: scrollLeft 15s linear infinite;
+ }
+
+ .logos-row.right .logos-track {
+   animation: scrollRight 15s linear infinite;
+ }
+
+ @keyframes scrollLeft {
+   from {
+     transform: translateX(0);
+   }
+
+   to {
+     transform: translateX(-50%);
+   }
+ }
+
+ @keyframes scrollRight {
+   from {
+     transform: translateX(-50%);
+   }
+
+   to {
+     transform: translateX(0);
+   }
+ }
+
+ .line-neon {
+   width: 70%;
+   height: 2px;
+   margin: 40px auto;
+   background: linear-gradient(to right, transparent, #CBFE1C, transparent);
+   box-shadow: 0 0 15px #CBFE1C;
+ }
+
+ .team-card {
+   position: relative;
+   border-radius: 20px;
+   overflow: hidden;
+   cursor: pointer;
+ }
+
+ .team-card img {
+   width: 100%;
+   height: 320px;
+   object-fit: cover;
+   transition: 0.4s;
+ }
+
+ /* Overlay */
+ .overlay {
+   position: absolute;
+   inset: 0;
+   background: rgba(0, 0, 0, 0.75);
+
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-end;
+   padding: 15px;
+
+   transition: 0.4s;
+ }
+
+ .overlay span {
+   color: #ccc;
+   font-size: 14px;
+ }
+
+ /* Hover */
+ .team-card:hover img {
+   transform: scale(1.1);
+ }
+
+ .team-card:hover .overlay {
+   background: rgba(0, 0, 0, 0);
+ }
+
+ .team-card:hover {
+   box-shadow: 0 0 20px #d4ff00;
+ }
+
+ .gamers {
+   background-color:#0B0E13;
+ }
+
+ .inner-gamer-card::after {
+   content: "";
+   position: absolute;
+   backdrop-filter: grayscale(100%);
+   height: 100%;
+   width: 100%;
+   transform: translateY(0);
+   left: 0;
+   top: 0;
+   right: 0;
+   transition: 0.5s ease;
+ }
+
+ .inner-gamer-card:hover::after {
+   transform: translateY(-100%);
+ }
+
+ .rotaion-part {
+   rotate: 90deg;
+ }
+
+ .fs-small {
+   font-size: small;
+ }
+ .footer-section{
+    background-color:#101624;
+ }
+ .back-ground-main-color{
+    background-color: #C8FD20;
+ }
+ .icon-normlization{
+    width: 50px;
+    height: 50px;
+ }
+ .footer-card{
+    background-color: #1E2939;
+ }
+ .icon-social{
+    background-color: #0B0E13;
+    transition: 0.3s;
+ } 
+ .icon-social:hover{
+    background-color: #273B1F;
+ }
+ 
+ .special-card-contact{
+    background-image: linear-gradient( to right , #C8FD20, #17E072);
+ }
+ 
+.footer-dark {
+  background-color: #050505;
+  color: #a3a3a3;
+}
+
+.brand-logo {
+  color: #CBFE1C;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  color: #a3a3a3;
+  font-size: 1.2rem;
+  margin-right: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-links li {
+  margin-bottom: 1rem;
+}
+
+.footer-links a, 
+.footer-bottom-links a {
+  color: #a3a3a3;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.footer-links a:hover, 
+.footer-bottom-links a:hover, 
+.social-icons a:hover {
+  color: #CBFE1C;
+}
+
+.custom-divider {
+  border-color: #333333;
+  opacity: 1;
+}
+
+.bottom-footer-text {
+  font-size: 0.9rem;
+}
+.btn-main {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(90deg, #C8FD20, #CBFE1C);
+  color: #3a3a00 !important;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 18px;
+  transition: all 0.3s ease;
+
+  box-shadow: 0 8px 20px rgba(255, 255, 0, 0.25);
+}
+.btn-main:focus,
+.btn-main:active {
+  box-shadow: none !important;
+  outline: none;
+}
+.btn-main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -80%;
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.7),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+}
+.btn-main:hover::before {
+  left: 120%;
+  transition: 0.6s;
+}
+.btn-main:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(255, 255, 0, 0.4);
+}
+input, 
+select, 
+textarea {
+    background-color: #364153 !important; 
+    color: #ffffff; 
+    border: 2px solid #364153 !important; 
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    outline: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
